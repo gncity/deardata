@@ -45,7 +45,7 @@ class Object
   Object()
   {
     //loading the csv into a variable as a array of strings and then getting the length of the array.
-    lightData = loadStrings("mockdata.csv");
+    lightData = loadStrings("realdata.csv");
     data = new String [lightData.length][];
     // looping through the length to split each column of each row of data into a 2d array
     for (int i = 0; i < lightData.length; i++) {
