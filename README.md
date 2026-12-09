@@ -1,8 +1,9 @@
-# deardata
-My first idea for what 100 data items to collect:
+# dear data
 
-How many times I have to recharge my phone in a day and at what mood i am, the app that i used most and the weather when I do charge it.
+I have recorded 100 data items about me playing a game Gta 6
 
-Why did I pick this:
+I have recorded the speed,size,colour of the cars i was stealing in the game...
 
-Majority of my day revolves around my phone. For checking tube status on google maps and tflGo, checking prayer times and my timetable on chrome, listening to music on YouTube Music, watching some Minecraft video or sidemen video before bed which is definitely not healthy, or messaging and checking on emails on whatsapp gmail and outlook.
+i also decide to record the temperature i was feeling at every instance of stealing a car within the game and also wether it was raining in real life or not
+
+I then portrayed this a sketch of shapes that belong to the speed of a car with also the colour filling the shape and the tempreture i was feeling affecting the colour of the outline and wether it was raining or not affecting the outline weight of the shapes.
